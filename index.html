@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Programa - Concienciación en Ciberseguridad | TecNM</title>
+  <meta name="description" content="Módulos: Contraseñas · Phishing · Dispositivos · Redes sociales" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#050505] text-slate-100 antialiased">
+  <header class="w-full bg-black/60 backdrop-blur sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-4 px-6 py-4">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 bg-green-400 rounded flex items-center justify-center shadow-md">
+          <span class="text-black font-bold">Tec</span>
+        </div>
+        <div>
+          <h1 class="font-oswald text-xl tracking-wider">Programa de  Concienciación  TecNM</h1>
+          <p class="text-xs text-green-300">Ciberseguridad: Contraseñas · Phishing · Dispositivos · Redes</p>
+        </div>
+      </div>
+      <nav class="flex items-center gap-3">
+        <a class="nav-link" data-target="home">Inicio</a>
+        <a class="nav-link" data-target="contrasenas">Contraseñas</a>
+        <a class="nav-link" data-target="phishing">Phishing</a>
+        <a class="nav-link" data-target="dispositivos">Dispositivos</a>
+        <a class="nav-link" data-target="redes">Redes</a>
+        <button id="cta" class="ml-3 px-4 py-2 bg-green-400 text-black rounded font-semibold">Ver recursos</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-12">
+    <section id="home" class="relative rounded-lg overflow-hidden shadow-2xl">
+      <img src="assets/eded56e8-51b4-420f-a275-00e6c389af39.png" alt="Hero" class="w-full h-72 object-cover grayscale contrast-110 brightness-90" />
+      <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-transparent to-black/40 flex items-center">
+        <div class="max-w-3xl ml-8">
+          <h2 class="text-5xl font-oswald tracking-tight text-white drop-shadow-lg">CIBER<span class="text-green-400">SEGURIDAD</span></h2>
+          <p class="mt-4 text-slate-200 max-w-xl">Cómo proteger tu información: materiales didácticos en cuatro módulos: Contraseñas, Phishing, Dispositivos y Redes Sociales. Contenido visual y práctico.</p>
+          <div class="mt-6 flex gap-3">
+            <button class="btn-primary" data-target="contrasenas">Empezar</button>
+            <button class="btn-ghost" id="learnMore">Leer más</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+      <article id="contrasenas-panel" class="module-card p-6 rounded-lg relative overflow-hidden">
+        <div class="module-badge">Contraseñas</div>
+        <h3 class="text-2xl font-semibold">Contraseñas seguras</h3>
+        <p class="mt-2 text-slate-300">Consejos prácticos para crear y gestionar claves robustas.</p>
+        <ul class="mt-4 list-disc ml-5 text-slate-300">
+          <li>Frases largas y memorables</li>
+          <li>Gestores y MFA</li>
+          <li>No reutilizar contraseñas</li>
+        </ul>
+        <button class="mt-4 btn-outline" data-target="contrasenas">Ver teoría</button>
+      </article>
+
+      <article id="phishing-panel" class="module-card p-6 rounded-lg relative overflow-hidden">
+        <div class="module-badge">Phishing</div>
+        <h3 class="text-2xl font-semibold">Phishing</h3>
+        <p class="mt-2 text-slate-300">Reconoce intentos de suplantación y aprende a actuar.</p>
+        <ul class="mt-4 list-disc ml-5 text-slate-300">
+          <li>Señales de alerta</li>
+          <li>Tipos: smishing, vishing, BEC</li>
+          <li>¿Qué hacer ante un correo sospechoso?</li>
+        </ul>
+        <button class="mt-4 btn-outline" data-target="phishing">Ver teoría</button>
+      </article>
+
+      <article id="dispositivos-panel" class="module-card p-6 rounded-lg relative overflow-hidden">
+        <div class="module-badge">Dispositivos</div>
+        <h3 class="text-2xl font-semibold">Dispositivos y uso seguro</h3>
+        <p class="mt-2 text-slate-300">Protege tus equipos: actualizaciones, USB, backups y más.</p>
+        <ul class="mt-4 list-disc ml-5 text-slate-300">
+          <li>Seguridad física</li>
+          <li>Actualizaciones y parches</li>
+          <li>Copias de seguridad 3-2-1</li>
+        </ul>
+        <button class="mt-4 btn-outline" data-target="dispositivos">Ver teoría</button>
+      </article>
+
+      <article id="redes-panel" class="module-card p-6 rounded-lg relative overflow-hidden">
+        <div class="module-badge">Redes</div>
+        <h3 class="text-2xl font-semibold">Seguridad en redes sociales</h3>
+        <p class="mt-2 text-slate-300">Administra tu privacidad y evita suplantaciones.</p>
+        <ul class="mt-4 list-disc ml-5 text-slate-300">
+          <li>Configura privacidad</li>
+          <li>No publiques datos sensibles</li>
+          <li>Activa 2FA</li>
+        </ul>
+        <button class="mt-4 btn-outline" data-target="redes">Ver teoría</button>
+      </article>
+    </section>
+
+    <section id="contrasenas" class="theory mt-10 hidden">
+      <div class="prose max-w-none text-slate-200">
+        <h2>Contraseñas seguras</h2>
+        <p>Las contraseñas son la llave de tu vida digital. Evita contraseñas predecibles y reutilizadas. Usa frases largas mezclando mayúsculas, minúsculas, números y símbolos. Utiliza gestores y activa MFA.</p>
+        <h3>Malas prácticas</h3>
+        <ul>
+          <li>Crear contraseñas fáciles</li>
+          <li>Reutilizar contraseñas</li>
+          <li>Compartirlas inseguramente</li>
+        </ul>
+	<h2>Características de una buena contraseña</h2>
+        <p>Robuztez, No compartirla, no usar la misma</p>
+        <h3>Herramientas</h3>
+        <p><a href="https://password.kaspersky.com/es/" target="_blank" rel="noopener" class="text-green-300 underline">Kaspersky Password Checker</a> · <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener" class="text-green-300 underline">Have I Been Pwned</a></p>
+      </div>
+    </section>
+
+    <section id="phishing" class="theory mt-10 hidden">
+      <div class="prose max-w-none text-slate-200">
+        <h2>Phishing</h2>
+        <p>El phishing es ingeniería social que busca engañar al usuario para robar información o inducir acciones. Revisa remitente, enlaces y evita abrir archivos adjuntos sospechosos.</p>
+        <h3>Señales</h3>
+        <ol>
+          <li>Dominio sospechoso</li>
+          <li>Urgencia</li>
+          <li>Solicitan credenciales</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="dispositivos" class="theory mt-10 hidden">
+      <div class="prose max-w-none text-slate-200">
+        <h2>Dispositivos y su uso seguro</h2>
+        <p>Mantén tus dispositivos actualizados, no conectes USB desconocidas, haz copias de seguridad y protege físicamente tus equipos.</p>
+        <h3>Buenas prácticas</h3>
+        <ul>
+          <li>Bloquear sesión al alejarse</li>
+          <li>Actualizaciones automáticas</li>
+          <li>Copia de seguridad 3-2-1</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="redes" class="theory mt-10 hidden">
+      <div class="prose max-w-none text-slate-200">
+        <h2>Seguridad en Redes Sociales</h2>
+        <p>Cuida tu identidad digital: evita publicar información sensible, revisa permisos de aplicaciones y configura privacidad en cada red.</p>
+        <h3>Tips</h3>
+        <ul>
+          <li>Activar verificación en dos pasos</li>
+          <li>No compartir datos personales</li>
+          <li>Reportar perfiles falsos</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="max-w-6xl mx-auto px-6 py-8 text-slate-400">
+    <div class="flex items-center justify-between">
+      <div>
+        <strong>TecNM</strong> — Material de concientización en ciberseguridad
+      </div>
+      <div class="text-sm">© 2025 - Programa educativo</div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
